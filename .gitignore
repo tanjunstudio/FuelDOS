@@ -1,0 +1,13 @@
+# Compilazione C / DJGPP
+*.o
+*.obj
+*.exe
+
+# Configurazioni locali di VS Code
+.vscode/launch.json
+.vscode/tasks.json
+
+# File temporanei
+Thumbs.db
+.DS_Store
+Desktop.ini
